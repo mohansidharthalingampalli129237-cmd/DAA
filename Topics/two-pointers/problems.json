@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T16:20:11.488Z",
+  "updatedAt": "2026-12-15T16:20:36.918Z",
   "problems": [
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "0027-remove-element/",
+      "readmePath": "0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "0027-remove-element/0027-remove-element.py",
+          "sha": "c159f742476617b8f1d5bf50c86c4a824f8cd764",
+          "lastSyncedAt": "2026-12-15T16:20:36.918Z"
+        }
+      ]
+    },
     {
       "frontendId": "88",
       "title": "Merge Sorted Array",
