@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-15T16:14:23.758Z",
+  "updatedAt": "2026-12-15T16:14:41.891Z",
   "problems": [
+    {
+      "frontendId": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "problemName": "0654-maximum-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-binary-tree/",
+      "folderPath": "0654-maximum-binary-tree/",
+      "readmePath": "0654-maximum-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0654-maximum-binary-tree.py",
+          "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.py",
+          "sha": "910e0f41acb1c64e3d494c93929dcfb356a383af",
+          "lastSyncedAt": "2026-12-15T16:14:41.891Z"
+        }
+      ]
+    },
     {
       "frontendId": "889",
       "title": "Construct Binary Tree from Preorder and Postorder Traversal",
