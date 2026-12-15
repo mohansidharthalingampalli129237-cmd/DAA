@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greedy",
+    "name": "Greedy",
+    "tagId": "17"
+  },
+  "updatedAt": "2026-12-15T16:11:20.813Z",
+  "problems": [
+    {
+      "frontendId": "1013",
+      "title": "Partition Array Into Three Parts With Equal Sum",
+      "slug": "partition-array-into-three-parts-with-equal-sum",
+      "problemName": "1013-partition-array-into-three-parts-with-equal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/",
+      "folderPath": "1013-partition-array-into-three-parts-with-equal-sum/",
+      "readmePath": "1013-partition-array-into-three-parts-with-equal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1013-partition-array-into-three-parts-with-equal-sum.py",
+          "path": "1013-partition-array-into-three-parts-with-equal-sum/1013-partition-array-into-three-parts-with-equal-sum.py",
+          "sha": "0cd97d06441f51260aca0edda65a71da0e2a8a70",
+          "lastSyncedAt": "2026-12-15T16:11:20.813Z"
+        }
+      ]
+    }
+  ]
+}
