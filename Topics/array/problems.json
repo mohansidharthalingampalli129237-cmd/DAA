@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:12:04.181Z",
+  "updatedAt": "2026-12-15T16:12:19.979Z",
   "problems": [
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "0860-lemonade-change/",
+      "readmePath": "0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0860-lemonade-change.py",
+          "path": "0860-lemonade-change/0860-lemonade-change.py",
+          "sha": "f2f9a586bc2adfa5ffe586bab5e3f4ceed60eafa",
+          "lastSyncedAt": "2026-12-15T16:12:19.979Z"
+        }
+      ]
+    },
     {
       "frontendId": "942",
       "title": "DI String Match",
