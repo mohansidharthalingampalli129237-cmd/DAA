@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-15T16:12:04.181Z",
+  "problems": [
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "0942-di-string-match/",
+      "readmePath": "0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0942-di-string-match.py",
+          "path": "0942-di-string-match/0942-di-string-match.py",
+          "sha": "be1839fa4984a425bab1df75f44679c4c5cad28e",
+          "lastSyncedAt": "2026-12-15T16:12:04.181Z"
+        }
+      ]
+    }
+  ]
+}
