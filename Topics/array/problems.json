@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:12:43.456Z",
+  "updatedAt": "2026-12-15T16:12:57.211Z",
   "problems": [
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0455-assign-cookies.py",
+          "path": "0455-assign-cookies/0455-assign-cookies.py",
+          "sha": "628061f3959d1e17a9c00d5151858a68a37d6106",
+          "lastSyncedAt": "2026-12-15T16:12:57.211Z"
+        }
+      ]
+    },
     {
       "frontendId": "561",
       "title": "Array Partition",
