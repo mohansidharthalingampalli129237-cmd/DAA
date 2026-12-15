@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-15T16:14:41.891Z",
+  "updatedAt": "2026-12-15T16:15:04.291Z",
   "problems": [
+    {
+      "frontendId": "558",
+      "title": "Logical OR of Two Binary Grids Represented as Quad-Trees",
+      "slug": "logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "problemName": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/logical-or-of-two-binary-grids-represented-as-quad-trees/",
+      "folderPath": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/",
+      "readmePath": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees.py",
+          "path": "0558-logical-or-of-two-binary-grids-represented-as-quad-trees/0558-logical-or-of-two-binary-grids-represented-as-quad-trees.py",
+          "sha": "7fdb62a47b9cba5f49af7a2469d5d7393e3163f6",
+          "lastSyncedAt": "2026-12-15T16:15:04.291Z"
+        }
+      ]
+    },
     {
       "frontendId": "654",
       "title": "Maximum Binary Tree",
