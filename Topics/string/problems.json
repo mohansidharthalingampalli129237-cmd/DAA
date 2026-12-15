@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:15:23.790Z",
+  "updatedAt": "2026-12-15T16:20:52.273Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "0020-valid-parentheses/",
+      "readmePath": "0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0020-valid-parentheses.py",
+          "path": "0020-valid-parentheses/0020-valid-parentheses.py",
+          "sha": "3c116cb0d536fd7f2dbcd9737fd71ca21cfa665e",
+          "lastSyncedAt": "2026-12-15T16:20:52.273Z"
+        }
+      ]
+    },
     {
       "frontendId": "395",
       "title": "Longest Substring with At Least K Repeating Characters",
