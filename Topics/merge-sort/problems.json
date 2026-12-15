@@ -5,8 +5,28 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-15T16:13:56.580Z",
+  "updatedAt": "2026-12-15T16:18:03.393Z",
   "problems": [
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "0148-sort-list/",
+      "readmePath": "0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0148-sort-list.py",
+          "path": "0148-sort-list/0148-sort-list.py",
+          "sha": "ae891fd16f77377233cc921199f7ab2aefff99f9",
+          "lastSyncedAt": "2026-12-15T16:18:03.393Z"
+        }
+      ]
+    },
     {
       "frontendId": "912",
       "title": "Sort an Array",
