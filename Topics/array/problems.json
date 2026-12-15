@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:16:33.947Z",
+  "updatedAt": "2026-12-15T16:16:58.120Z",
   "problems": [
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "0240-search-a-2d-matrix-ii/",
+      "readmePath": "0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0240-search-a-2d-matrix-ii.py",
+          "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.py",
+          "sha": "47b74533a4c38d63790c96d2506d869070af750d",
+          "lastSyncedAt": "2026-12-15T16:16:58.120Z"
+        }
+      ]
+    },
     {
       "frontendId": "307",
       "title": "Range Sum Query - Mutable",
