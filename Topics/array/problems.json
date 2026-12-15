@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:16:19.519Z",
+  "updatedAt": "2026-12-15T16:16:33.947Z",
   "problems": [
+    {
+      "frontendId": "307",
+      "title": "Range Sum Query - Mutable",
+      "slug": "range-sum-query-mutable",
+      "problemName": "0307-range-sum-query-mutable",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-mutable/",
+      "folderPath": "0307-range-sum-query-mutable/",
+      "readmePath": "0307-range-sum-query-mutable/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0307-range-sum-query-mutable.py",
+          "path": "0307-range-sum-query-mutable/0307-range-sum-query-mutable.py",
+          "sha": "c8dd42763d2bae4f9e93346a8d7598f4b1449565",
+          "lastSyncedAt": "2026-12-15T16:16:33.947Z"
+        }
+      ]
+    },
     {
       "frontendId": "324",
       "title": "Wiggle Sort II",
