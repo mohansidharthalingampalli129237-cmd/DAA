@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:12:19.979Z",
+  "updatedAt": "2026-12-15T16:12:36.889Z",
   "problems": [
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "0605-can-place-flowers/",
+      "readmePath": "0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0605-can-place-flowers.py",
+          "path": "0605-can-place-flowers/0605-can-place-flowers.py",
+          "sha": "d391a070d3b498fd72a93ed51cd5b477a490ae9e",
+          "lastSyncedAt": "2026-12-15T16:12:36.889Z"
+        }
+      ]
+    },
     {
       "frontendId": "860",
       "title": "Lemonade Change",
