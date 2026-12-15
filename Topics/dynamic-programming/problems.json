@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:13:38.579Z",
+  "updatedAt": "2026-12-15T16:19:19.592Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0053-maximum-subarray.py",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.py",
+          "sha": "01e90dd682d0bbc1fb44c1e7de23924bc0e5b311",
+          "lastSyncedAt": "2026-12-15T16:19:19.592Z"
+        }
+      ]
+    },
     {
       "frontendId": "918",
       "title": "Maximum Sum Circular Subarray",
