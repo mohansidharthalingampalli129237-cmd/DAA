@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-15T16:12:19.979Z",
+  "updatedAt": "2026-12-15T16:12:27.136Z",
   "problems": [
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "0680-valid-palindrome-ii/",
+      "readmePath": "0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0680-valid-palindrome-ii.py",
+          "path": "0680-valid-palindrome-ii/0680-valid-palindrome-ii.py",
+          "sha": "1485135a0167c4daaec8ff69d858cbbbc5199b79",
+          "lastSyncedAt": "2026-12-15T16:12:27.136Z"
+        }
+      ]
+    },
     {
       "frontendId": "860",
       "title": "Lemonade Change",
