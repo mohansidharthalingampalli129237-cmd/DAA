@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:12:57.211Z",
+  "updatedAt": "2026-12-15T16:13:27.427Z",
   "problems": [
     {
       "frontendId": "455",
@@ -84,6 +84,26 @@
           "path": "0860-lemonade-change/0860-lemonade-change.py",
           "sha": "f2f9a586bc2adfa5ffe586bab5e3f4ceed60eafa",
           "lastSyncedAt": "2026-12-15T16:12:19.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "problemName": "0932-beautiful-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/beautiful-array/",
+      "folderPath": "0932-beautiful-array/",
+      "readmePath": "0932-beautiful-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0932-beautiful-array.py",
+          "path": "0932-beautiful-array/0932-beautiful-array.py",
+          "sha": "8e529b53bf9d2819c0657f116c57d22f0778fd2b",
+          "lastSyncedAt": "2026-12-15T16:13:27.427Z"
         }
       ]
     },
