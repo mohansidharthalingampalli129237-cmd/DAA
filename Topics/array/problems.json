@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:13:56.580Z",
+  "updatedAt": "2026-12-15T16:14:23.758Z",
   "problems": [
     {
       "frontendId": "455",
@@ -84,6 +84,26 @@
           "path": "0860-lemonade-change/0860-lemonade-change.py",
           "sha": "f2f9a586bc2adfa5ffe586bab5e3f4ceed60eafa",
           "lastSyncedAt": "2026-12-15T16:12:19.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "889",
+      "title": "Construct Binary Tree from Preorder and Postorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+      "problemName": "0889-construct-binary-tree-from-preorder-and-postorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-postorder-traversal/",
+      "folderPath": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/",
+      "readmePath": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0889-construct-binary-tree-from-preorder-and-postorder-traversal.py",
+          "path": "0889-construct-binary-tree-from-preorder-and-postorder-traversal/0889-construct-binary-tree-from-preorder-and-postorder-traversal.py",
+          "sha": "e32602e6e6657b53455f3b6da439d96ca4e2aa25",
+          "lastSyncedAt": "2026-12-15T16:14:23.758Z"
         }
       ]
     },
