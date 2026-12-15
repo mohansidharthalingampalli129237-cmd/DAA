@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-15T16:12:36.889Z",
+  "updatedAt": "2026-12-15T16:12:43.456Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0561-array-partition.py",
+          "path": "0561-array-partition/0561-array-partition.py",
+          "sha": "23f9f17121096e579b34e63fcdfabac5456caa52",
+          "lastSyncedAt": "2026-12-15T16:12:43.456Z"
+        }
+      ]
+    },
     {
       "frontendId": "605",
       "title": "Can Place Flowers",
