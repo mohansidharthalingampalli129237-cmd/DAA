@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:20:03.635Z",
+  "updatedAt": "2026-12-15T16:21:15.163Z",
   "problems": [
     {
       "frontendId": "53",
@@ -104,6 +104,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.py",
           "sha": "a50a503dee86959d076cc305f37da9e41ac12706",
           "lastSyncedAt": "2026-12-15T16:19:29.858Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3302",
+      "title": "Find the Lexicographically Smallest Valid Sequence",
+      "slug": "find-the-lexicographically-smallest-valid-sequence",
+      "problemName": "3302-find-the-lexicographically-smallest-valid-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/",
+      "folderPath": "3302-find-the-lexicographically-smallest-valid-sequence/",
+      "readmePath": "3302-find-the-lexicographically-smallest-valid-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "3302-find-the-lexicographically-smallest-valid-sequence.py",
+          "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.py",
+          "sha": "e5140884e85222d3ed696addb69017f1ba6ca96b",
+          "lastSyncedAt": "2026-12-15T16:21:15.163Z"
         }
       ]
     }
