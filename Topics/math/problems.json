@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:13:27.427Z",
+  "updatedAt": "2026-12-15T16:15:37.699Z",
   "problems": [
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0372-super-pow.py",
+          "path": "0372-super-pow/0372-super-pow.py",
+          "sha": "e0554a08c7c3ecd826ecd05aaecd732b6b496f2d",
+          "lastSyncedAt": "2026-12-15T16:15:37.699Z"
+        }
+      ]
+    },
     {
       "frontendId": "932",
       "title": "Beautiful Array",
