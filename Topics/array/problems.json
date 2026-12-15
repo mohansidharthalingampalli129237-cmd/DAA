@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:13:38.579Z",
+  "updatedAt": "2026-12-15T16:13:56.580Z",
   "problems": [
     {
       "frontendId": "455",
@@ -84,6 +84,26 @@
           "path": "0860-lemonade-change/0860-lemonade-change.py",
           "sha": "f2f9a586bc2adfa5ffe586bab5e3f4ceed60eafa",
           "lastSyncedAt": "2026-12-15T16:12:19.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0912-sort-an-array.py",
+          "path": "0912-sort-an-array/0912-sort-an-array.py",
+          "sha": "b1571c41ffdf59210eb278590610167ebe90cfc6",
+          "lastSyncedAt": "2026-12-15T16:13:56.580Z"
         }
       ]
     },
